@@ -12,12 +12,12 @@ export interface ReelFilm {
 
 export const STUDIO_REELS: ReelFilm[] = [
   {
-    id: "campaign-01",
-    label: "Film 01",
-    title: "Silk & Silhouette",
-    caption: "Bridal draping and occasionwear movement in natural studio light.",
-    src: "/video/hero_main.mp4",
-    poster: "/gallery/hero (1).png",
+    id: "about",
+    label: "Film 05",
+    title: "the Studio & Founder",
+    caption: "A calm, one-to-one design and custom stitching studio in Saravanampatti—founded in 2025 around thoughtful fit and personal craft.",
+    src: "/video/about_sudha_mam.mp4",
+    poster: "/gallery/sudha_mam.png",
   },
   {
     id: "campaign-02",
@@ -42,6 +42,14 @@ export const STUDIO_REELS: ReelFilm[] = [
     caption: "Precision machine stitching and hand finishing in Saravanampatti.",
     src: "/video/stitch.mp4",
     poster: "/video/stitch-poster.jpg",
+  },
+  {
+    id: "about",
+    label: "Film 05",
+    title: "the Studio & Founder",
+    caption: "A calm, one-to-one design and custom stitching studio in Saravanampatti—founded in 2025 around thoughtful fit and personal craft.",
+    src: "/video/about_sudha_mam.mp4",
+    poster: "/images/sudha_mam.png",
   },
 ];
 

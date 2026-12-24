@@ -13,48 +13,43 @@ type HeroSlide =
 const heroSlides: HeroSlide[] = [
   {
     type: "video",
-    src: "/video/hero_main.mp4",
+    src: "/video/new_main.mp4",
     alt: "MYTRAS fashion film featuring embroidered silk sarees",
   },
-  {
-    type: "video",
-    src: "/video/hero_main2.mp4",
-    alt: "MYTRAS fashion film featuring custom occasionwear",
-  },
-  {
-    type: "video",
-    src: "/video/hero_main3.mp4",
-    alt: "MYTRAS fashion film featuring boutique styling",
-  },
+  // {
+  //   type: "video",
+  //   src: "/video/hero_main2.mp4",
+  //   alt: "MYTRAS fashion film featuring custom occasionwear",
+  // },
+  // {
+  //   type: "video",
+  //   src: "/video/hero_main3.mp4",
+  //   alt: "MYTRAS fashion film featuring boutique styling",
+  // },
   {
     type: "image",
-    src: "/gallery/img1 (5).png",
+    src: "/images/new (8).jpg",
     alt: "Model wearing a red silk saree and embroidered blouse",
   },
   {
     type: "image",
-    src: "/gallery/hero (1).png",
+    src: "/images/new (7).jpg",
     alt: "A designer filming a model in a gold and magenta silk saree",
   },
   {
     type: "image",
-    src: "/gallery/hero (2).png",
+    src: "/images/new (2).jpg",
     alt: "Model wearing a gold and magenta silk saree beside a film camera",
   },
   {
     type: "image",
-    src: "/gallery/hero (4).png",
+    src: "/images/hero (3).png",
     alt: "Four models showcasing embroidered sarees and occasion blouses",
   },
   {
     type: "image",
-    src: "/gallery/hero (5).png",
+    src: "/images/hero1.png",
     alt: "Models in pastel and jewel-toned embroidered occasionwear",
-  },
-  {
-    type: "image",
-    src: "/gallery/hero (6).png",
-    alt: "Model wearing a rich burgundy and gold saree",
   },
 ];
 

@@ -17,5 +17,5 @@ export const studio = {
     "https://www.justdial.com/Coimbatore/Mytras-Design-Studio-Next-To-Kct-Saravanampatti/0422PX422-X422-251202150855-U2T3_BZDET",
   googleBusiness: "https://www.google.com/search?kgmid=%2Fg%2F11ytcnc9wj",
   youtube: "https://www.youtube.com/@mytras_design_studio/shorts",
-  map: "https://www.google.com/maps/search/?api=1&query=First+Floor%2C+ARR+Complex%2C+88%2F7%2C+Thudiyalur+Road%2C+Saravanampatti%2C+Coimbatore+641035",
+  map: "https://www.google.com/maps/place/MYTRAS+Design+Studio/@11.0822746,76.9842836,17z/data=!3m1!5s0x3ba8f7bfb8a8009b:0xe8b5b68c7deb3042!4m14!1m7!3m6!1s0x3ba8f711cde9271f:0x805a6d109ef22fee!2sMYTRAS+Design+Studio!8m2!3d11.0822746!4d76.9868639!16s%2Fg%2F11ytcnc9wj!3m5!1s0x3ba8f711cde9271f:0x805a6d109ef22fee!8m2!3d11.0822746!4d76.9868639!16s%2Fg%2F11ytcnc9wj?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
 } as const;

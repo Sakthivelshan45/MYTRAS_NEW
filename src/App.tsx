@@ -3,11 +3,13 @@ import { Navbar } from "@/components/navbar";
 import { SiteFooter } from "@/components/site-footer";
 import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { ShortlistFloatingBar, ShortlistProvider } from "./context/shortlist-context";
+import { collectionCategories } from "@/data/collection-categories";
 import { RouterProvider, usePathname } from "./shims/next-navigation";
 import AboutPage from "./pages/AboutPage";
 import BookAppointmentPage from "./pages/BookAppointmentPage";
 import CategoriesPage from "./pages/CategoriesPage";
 import CategoryDetailPage from "./pages/CategoryDetailPage";
+import CollectionCategoryPage from "./pages/CollectionCategoryPage";
 import CollectionsPage from "./pages/CollectionsPage";
 import ContactPage from "./pages/ContactPage";
 import CustomizationPage from "./pages/CustomizationPage";
@@ -27,6 +29,9 @@ function normalizePath(path: string): string {
 function ActiveRoute() {
   const rawPathname = usePathname();
   const pathname = normalizePath(rawPathname);
+  const collectionCategory = collectionCategories.find(
+    (category) => pathname === `/collections/${category.slug}`,
+  );
 
   useEffect(() => {
     const titles: Record<string, string> = {
@@ -40,8 +45,20 @@ function ActiveRoute() {
       "/products": "Lookbook | MYTRAS Design Studio",
       "/services": "Services | MYTRAS Design Studio",
     };
-    document.title = titles[pathname] ?? "MYTRAS Design Studio | Coimbatore";
-  }, [pathname]);
+    document.title =
+      collectionCategory?.metaTitle ??
+      titles[pathname] ??
+      "MYTRAS Design Studio | Coimbatore";
+
+    if (collectionCategory) {
+      const descriptionMeta = document.querySelector<HTMLMetaElement>(
+        'meta[name="description"]',
+      );
+      if (descriptionMeta) {
+        descriptionMeta.content = collectionCategory.metaDescription;
+      }
+    }
+  }, [pathname, collectionCategory?.metaDescription, collectionCategory?.metaTitle]);
 
   if (pathname === "/") return <HomePage />;
   if (pathname === "/about") return <AboutPage />;
@@ -52,6 +69,11 @@ function ActiveRoute() {
   if (pathname === "/customization") return <CustomizationPage />;
   if (pathname === "/products") return <ProductsPage />;
   if (pathname === "/services") return <ServicesPage />;
+
+  if (pathname.startsWith("/collections/")) {
+    const slug = decodeURIComponent(pathname.slice("/collections/".length));
+    return <CollectionCategoryPage slug={slug} />;
+  }
 
   if (pathname.startsWith("/categories/")) {
     const slug = decodeURIComponent(pathname.slice("/categories/".length));

@@ -6,7 +6,7 @@ import { studio } from "@/data/studio";
 
 const phoneNumber = `+${studio.whatsapp.replace("https://wa.me/", "")}`;
 const readablePhoneNumber = `${phoneNumber.slice(0, 3)} ${phoneNumber.slice(3, 8)} ${phoneNumber.slice(8)}`;
-const mapEmbed = `https://maps.google.com/maps?q=${encodeURIComponent(studio.address)}&z=15&output=embed`;
+const mapEmbed = "https://maps.google.com/maps?q=11.0822746%2C76.9868639&z=17&output=embed";
 
 const ASSURANCES = [
   "Stitched to your measurements",

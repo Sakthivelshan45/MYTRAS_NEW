@@ -31,10 +31,10 @@ const PRINCIPLES = [
 ];
 
 const STUDIO_MOSAIC = [
-  { src: "/images/img (1).png", alt: "MYTRAS editorial look one" },
-  { src: "/images/img (2).png", alt: "MYTRAS editorial look two" },
-  { src: "/gallery/hero (3).png", alt: "MYTRAS gold border study" },
-  { src: "/gallery/craft-05.jpg", alt: "MYTRAS worktable detail" },
+  { src: "/images/new (9).jpeg", alt: "MYTRAS editorial look one" },
+  { src: "/images/img (3).png", alt: "MYTRAS editorial look two" },
+  { src: "/images/new (2).jpeg", alt: "MYTRAS gold border study" },
+  { src: "/images/new (5).jpg", alt: "MYTRAS worktable detail" },
 ];
 
 export default function AboutPage() {
@@ -95,7 +95,7 @@ export default function AboutPage() {
               <div className="col-span-7 overflow-hidden bg-[#E9DFD1]">
                 <div className="relative aspect-[3/4] w-full">
                   <StudioImage
-                    src="/gallery/img1 (2).png"
+                    src="/gallery/sudha_mam.png"
                     alt="Deep blue saree with gold-embroidered blouse crafted style reference"
                   />
                 </div>
@@ -103,7 +103,7 @@ export default function AboutPage() {
               <div className="col-span-5 flex flex-col gap-4 pt-10">
                 <div className="relative aspect-[3/4] overflow-hidden bg-[#E9DFD1]">
                   <StudioImage
-                    src="/gallery/craft-06.jpg"
+                    src="/gallery/sudha_mam.jpeg"
                     alt="Hands guiding fabric beneath a sewing machine at MYTRAS"
                   />
                 </div>

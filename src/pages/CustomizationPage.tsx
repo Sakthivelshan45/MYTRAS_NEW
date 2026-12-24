@@ -37,7 +37,6 @@ const BRING_CHECKLIST = [
 ];
 
 const REFERENCE_PICKER = [
-<<<<<<< HEAD
   {
     id: "ref-navy",
     title: "Mint tulle party dress",
@@ -62,12 +61,6 @@ const REFERENCE_PICKER = [
     image: "/images/new (9).jpeg",
     imageAlt: "A woman wearing a red silk saree with gold details",
   },
-=======
-  { id: "ref-navy", title: "Royal Navy Blouse", image: "/gallery/img1 (2).png" },
-  { id: "ref-bridal", title: "Ivory Bridal Gown", image: "/gallery/img1 (3).png" },
-  { id: "ref-crimson", title: "Crimson Silk & Gold", image: "/gallery/img1 (5).png" },
-  { id: "ref-trio", title: "Festive Ensemble", image: "/gallery/img1 (1).png" },
->>>>>>> origin/main
 ];
 
 export default function CustomizationPage() {
@@ -179,11 +172,7 @@ export default function CustomizationPage() {
                     <div className="relative aspect-[3/4] overflow-hidden bg-[#E9DFD1]">
                       <StudioImage
                         src={ref.image}
-<<<<<<< HEAD
                         alt={ref.imageAlt}
-=======
-                        alt={ref.title}
->>>>>>> origin/main
                         className="transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     </div>

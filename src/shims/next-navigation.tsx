@@ -5,6 +5,15 @@ interface RouterContextValue {
   navigate: (to: string, replace?: boolean) => void;
 }
 
+export function scrollToPageTop() {
+  const resetScroll = () => {
+    window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior });
+  };
+
+  resetScroll();
+  window.requestAnimationFrame(resetScroll);
+}
+
 const RouterContext = createContext<RouterContextValue>({
   pathname: "/",
   navigate: () => {},
@@ -47,7 +56,7 @@ export function RouterProvider({ children }: { children: React.ReactNode }) {
         }
       }, 60);
     } else {
-      window.scrollTo({ top: 0, behavior: "auto" });
+      scrollToPageTop();
     }
   }, []);
 

@@ -30,7 +30,7 @@ export function PageHeading({
           playsInline
           poster={bgImage}
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-[0.38]"
+          className="pointer-events-none absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-[0.8]"
         >
           <source src={bgVideo} type="video/mp4" />
         </video>

@@ -7,7 +7,7 @@ export function OccasionFilm() {
       <video
         aria-label="MYTRAS design studio fashion film"
         autoPlay
-        className="absolute inset-0 h-full w-full object-cover grayscale"
+        className="absolute inset-0 h-full w-full origin-left scale-[1.08] object-cover object-left grayscale"
         loop
         muted
         playsInline

@@ -1,13 +1,5 @@
-<<<<<<< HEAD
 node_modules
 .next
 out
 *.tsbuildinfo
 .vercel
-=======
-node_modules
-.next
-out
-*.tsbuildinfo
-.vercel
->>>>>>> origin/main

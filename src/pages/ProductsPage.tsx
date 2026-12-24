@@ -41,7 +41,6 @@ const ARCHIVE_PLATES: GalleryItem[] = [
   { id: "plate-craft-2", src: "/gallery/craft-02.jpg", title: "Cutting & Finish", subtitle: "Saravanampatti studio" },
   { id: "plate-craft-3", src: "/gallery/craft-03.jpg", title: "Seam Precision", subtitle: "In-studio tailoring" },
   { id: "plate-craft-5", src: "/gallery/craft-05.jpg", title: "Detail Work", subtitle: "In-studio tailoring" },
-<<<<<<< HEAD
   { id: "plate-img-9", src: "/images/IMG (9).png", title: "Crimson silk portrait", subtitle: "MYTRAS · Client and celebration gallery" },
   { id: "plate-new-1-jpeg", src: "/images/new (1).jpeg", title: "Emerald occasion dress", subtitle: "MYTRAS · Client and celebration gallery" },
   { id: "plate-new-1-jpg", src: "/images/new (1).jpg", title: "Client and occasion look 01", subtitle: "MYTRAS · Client and celebration gallery" },
@@ -63,8 +62,6 @@ const ARCHIVE_PLATES: GalleryItem[] = [
   { id: "plate-new-9-jpg", src: "/images/new (9).jpg", title: "Client and occasion look 17", subtitle: "MYTRAS · Client and celebration gallery" },
   { id: "plate-new-10-jpeg", src: "/images/new (10).jpeg", title: "Client and occasion look 18", subtitle: "MYTRAS · Client and celebration gallery" },
   { id: "plate-new-10-jpg", src: "/images/new (10).jpg", title: "A celebration table", subtitle: "A detail from the celebration" },
-=======
->>>>>>> origin/main
 ];
 
 const LOOKBOOK_CATEGORIES = [
@@ -256,11 +253,7 @@ export default function ProductsPage() {
         <div className="flex flex-col justify-between gap-4 border-b border-[#292522]/15 pb-7 md:flex-row md:items-end">
           <div>
             <p className="text-[12px] font-medium tracking-[0.14em] text-[#2F4838]">
-<<<<<<< HEAD
               Visual archive · All {ARCHIVE_PLATES.length} plates
-=======
-              Visual archive · All 16 plates
->>>>>>> origin/main
             </p>
             <h2 className="font-editorial mt-2 text-[clamp(2.2rem,4vw,3.5rem)] font-normal leading-none text-[#292522]">
               From the Studio &amp; Campaign
