@@ -1,0 +1,6 @@
+{
+  "name": "MYTRAS Design Studio",
+  "description": "Custom stitching, designer blouses, bridal and festive wear from MYTRAS Design Studio in Saravanampatti, Coimbatore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
