@@ -1,6 +1,10 @@
 import { useState } from "react";
 import Link from "next/link";
+<<<<<<< HEAD
 import { ArrowRight, ArrowUpRight, Minus, Plus } from "lucide-react";
+=======
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+>>>>>>> origin/main
 import { studio } from "@/data/studio";
 
 type FaqGroup = "All" | "Process" | "Fabric & Fit" | "Visiting";
@@ -99,6 +103,7 @@ export function StudioFaq() {
   return (
     <section
       aria-labelledby="studio-faq-heading"
+<<<<<<< HEAD
       className="font-manrope relative overflow-hidden border-t border-[#292522]/10 bg-[#F7F4EF] py-20 text-[#292522] sm:py-28"
       id="faq"
     >
@@ -106,10 +111,21 @@ export function StudioFaq() {
         <div className="mx-auto max-w-4xl">
           <div className="text-center">
             <p className="inline-flex items-center rounded-full border border-[#2F4838]/15 bg-white/75 px-4 py-2 text-[0.64rem] font-semibold uppercase tracking-[0.2em] text-[#2F4838]">
+=======
+      className="font-manrope border-t border-[#292522]/10 bg-[#FBF8F3] py-24 text-[#292522] sm:py-32"
+      id="faq"
+    >
+      <div className="section-wrap">
+        <div className="mx-auto max-w-3xl">
+          {/* Serene Centered Masthead */}
+          <div className="text-center">
+            <p className="text-[0.68rem] font-semibold uppercase tracking-[0.26em] text-[#2F4838]">
+>>>>>>> origin/main
               Client Guidance
             </p>
             <h2
               id="studio-faq-heading"
+<<<<<<< HEAD
               className="font-marcellus mt-5 text-[clamp(2.5rem,5vw,4rem)] font-normal leading-[1.04] tracking-[-0.02em] text-[#1F1B18]"
             >
               Helpful answers, beautifully simple.
@@ -123,6 +139,24 @@ export function StudioFaq() {
             role="tablist"
             aria-label="Filter questions"
             className="mt-10 flex flex-wrap items-center justify-center gap-2"
+=======
+              className="font-marcellus mt-4 text-[clamp(2.2rem,4vw,3.4rem)] font-normal leading-[1.12] tracking-[0.01em] text-[#1F1B18]"
+            >
+              Frequently Asked Questions
+            </h2>
+            <div aria-hidden="true" className="mx-auto mt-6 flex items-center justify-center gap-3">
+              <span className="h-px w-10 bg-[#292522]/18" />
+              <span className="h-1.5 w-1.5 rotate-45 border border-[#B18A55]" />
+              <span className="h-px w-10 bg-[#292522]/18" />
+            </div>
+          </div>
+
+          {/* Minimal Centered Topic Filter */}
+          <div
+            role="tablist"
+            aria-label="Filter questions"
+            className="mt-10 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 border-b border-[#292522]/12 pb-4"
+>>>>>>> origin/main
           >
             {GROUPS.map((item) => {
               const active = group === item;
@@ -133,6 +167,7 @@ export function StudioFaq() {
                   role="tab"
                   aria-selected={active}
                   onClick={() => selectGroup(item)}
+<<<<<<< HEAD
                   className={`rounded-full border px-4 py-2 text-[0.72rem] font-medium tracking-[0.04em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2F4838] ${
                     active
                       ? "border-[#2F4838] bg-[#2F4838] text-white"
@@ -140,12 +175,32 @@ export function StudioFaq() {
                   }`}
                 >
                   {item}
+=======
+                  className={`relative pb-1 text-[0.76rem] font-medium tracking-[0.08em] transition-colors ${
+                    active
+                      ? "text-[#2F4838]"
+                      : "text-[#716A63] hover:text-[#1F1B18]"
+                  }`}
+                >
+                  {item}
+                  <span
+                    aria-hidden="true"
+                    className={`absolute -bottom-[17px] inset-x-0 h-[1.5px] bg-[#2F4838] transition-transform duration-300 ${
+                      active ? "scale-x-100" : "scale-x-0"
+                    }`}
+                  />
+>>>>>>> origin/main
                 </button>
               );
             })}
           </div>
 
+<<<<<<< HEAD
           <div className="mt-6 space-y-3">
+=======
+          {/* Dignified Single-Column Hairline Questions */}
+          <div className="divide-y divide-[#292522]/12 border-b border-[#292522]/12">
+>>>>>>> origin/main
             {visibleFaqs.map((faq, idx) => {
               const isOpen = openId === faq.id;
               const panelId = `faq-answer-${faq.id}`;
@@ -155,12 +210,31 @@ export function StudioFaq() {
               return (
                 <div
                   key={faq.id}
+<<<<<<< HEAD
                   className={`group/row overflow-hidden rounded-2xl border px-4 transition-colors duration-300 sm:px-6 ${
                     isOpen
                       ? "border-[#B18A55]/40 bg-white shadow-[0_16px_40px_rgba(41,37,34,0.07)]"
                       : "border-[#292522]/10 bg-white/70 hover:border-[#2F4838]/30"
                   }`}
                 >
+=======
+                  className={`group/row relative -mx-3 rounded-[2px] px-3 transition-colors duration-300 sm:-mx-5 sm:px-5 ${
+                    isOpen
+                      ? "bg-[#F3ECE0]/75"
+                      : "hover:bg-[#F4EFE6]/60"
+                  }`}
+                >
+                  {/* Animated Left Gold Accent Bar */}
+                  <span
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-y-3 left-0 w-[2px] origin-center rounded-full bg-gradient-to-b from-[#D4B27E] via-[#B18A55] to-[#D4B27E] transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                      isOpen
+                        ? "scale-y-100 opacity-100"
+                        : "scale-y-0 opacity-0 group-hover/row:scale-y-[0.45] group-hover/row:opacity-45"
+                    }`}
+                  />
+
+>>>>>>> origin/main
                   <h3>
                     <button
                       id={triggerId}
@@ -168,6 +242,7 @@ export function StudioFaq() {
                       aria-expanded={isOpen}
                       aria-controls={panelId}
                       onClick={() => setOpenId(isOpen ? null : faq.id)}
+<<<<<<< HEAD
                       className="group flex w-full items-center gap-3 py-4 text-left transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#2F4838] sm:gap-5 sm:py-5"
                     >
                       <span
@@ -175,13 +250,27 @@ export function StudioFaq() {
                           isOpen
                             ? "bg-[#2F4838] text-white"
                             : "bg-[#F3ECE0] text-[#766D60] group-hover:bg-[#E9DFD1]"
+=======
+                      className="group flex w-full items-center gap-4 py-7 text-left transition-colors sm:gap-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#2F4838]"
+                    >
+                      {/* Subtle Gold Index Number */}
+                      <span
+                        className={`w-6 shrink-0 text-[0.68rem] font-semibold tracking-[0.14em] tabular-nums transition-colors duration-300 ${
+                          isOpen
+                            ? "text-[#B18A55]"
+                            : "text-[#A0978B] group-hover:text-[#B18A55]"
+>>>>>>> origin/main
                         }`}
                       >
                         {displayIndex}
                       </span>
 
                       <span
+<<<<<<< HEAD
                         className={`flex-1 text-[0.96rem] font-medium leading-[1.45] tracking-[-0.005em] transition-colors duration-300 sm:text-[1.04rem] ${
+=======
+                        className={`flex-1 text-[1.02rem] font-medium leading-[1.5] tracking-[-0.005em] transition-colors duration-300 sm:text-[1.08rem] ${
+>>>>>>> origin/main
                           isOpen
                             ? "text-[#2F4838]"
                             : "text-[#1F1B18] group-hover:text-[#2F4838]"
@@ -190,6 +279,7 @@ export function StudioFaq() {
                         {faq.question}
                       </span>
 
+<<<<<<< HEAD
                       <span
                         aria-hidden="true"
                         className={`inline-flex size-9 shrink-0 items-center justify-center rounded-full transition-colors ${
@@ -199,6 +289,56 @@ export function StudioFaq() {
                         }`}
                       >
                         {isOpen ? <Minus aria-hidden="true" size={17} /> : <Plus aria-hidden="true" size={17} />}
+=======
+                      {/* Custom Gold Diamond Morphing Indicator Icon */}
+                      <span
+                        aria-hidden="true"
+                        className="relative inline-flex h-9 w-9 shrink-0 items-center justify-center"
+                      >
+                        <svg
+                          viewBox="0 0 36 36"
+                          className={`h-9 w-9 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                            isOpen ? "rotate-90 scale-105" : "rotate-0 group-hover:scale-105"
+                          }`}
+                          fill="none"
+                        >
+                          {/* Outer Diamond Frame */}
+                          <path
+                            d="M18 2.5L33.5 18L18 33.5L2.5 18L18 2.5Z"
+                            stroke="#B18A55"
+                            strokeWidth="1.15"
+                            className={`transition-all duration-500 ${
+                              isOpen
+                                ? "fill-[#B18A55]/14 stroke-[#B18A55]"
+                                : "fill-transparent stroke-[#B18A55]/55 group-hover:stroke-[#B18A55]"
+                            }`}
+                          />
+                          {/* Horizontal Hairline Bar */}
+                          <line
+                            x1="12.5"
+                            y1="18"
+                            x2="23.5"
+                            y2="18"
+                            stroke={isOpen ? "#2F4838" : "#B18A55"}
+                            strokeWidth="1.35"
+                            strokeLinecap="round"
+                            className="transition-colors duration-300"
+                          />
+                          {/* Vertical Hairline Bar (fades & collapses into horizontal bar when open) */}
+                          <line
+                            x1="18"
+                            y1="12.5"
+                            x2="18"
+                            y2="23.5"
+                            stroke={isOpen ? "#2F4838" : "#B18A55"}
+                            strokeWidth="1.35"
+                            strokeLinecap="round"
+                            className={`origin-center transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                              isOpen ? "scale-y-0 opacity-0" : "scale-y-100 opacity-100"
+                            }`}
+                          />
+                        </svg>
+>>>>>>> origin/main
                       </span>
                     </button>
                   </h3>
@@ -207,13 +347,21 @@ export function StudioFaq() {
                     id={panelId}
                     role="region"
                     aria-labelledby={triggerId}
+<<<<<<< HEAD
                     className={`grid transition-[grid-template-rows] duration-300 ease-out ${
+=======
+                    className={`grid transition-[grid-template-rows] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+>>>>>>> origin/main
                       isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
                     }`}
                   >
                     <div className="overflow-hidden">
                       <div
+<<<<<<< HEAD
                         className={`pb-6 pl-12 pr-2 transition-all duration-300 ease-out sm:pl-14 sm:pr-12 ${
+=======
+                        className={`pb-7 pl-10 pr-6 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:pl-12 sm:pr-12 ${
+>>>>>>> origin/main
                           isOpen
                             ? "translate-y-0 opacity-100 delay-75"
                             : "-translate-y-1.5 opacity-0"
@@ -251,9 +399,15 @@ export function StudioFaq() {
             })}
           </div>
 
+<<<<<<< HEAD
           <div className="mt-10 rounded-2xl border border-[#292522]/10 bg-[#E9DFD1]/60 px-5 py-6 text-center sm:px-8">
             <p className="text-[0.94rem] font-medium text-[#292522]">Still deciding?</p>
             <p className="mt-2 text-sm font-light text-[#5E5750]">
+=======
+          {/* Quiet Closing Line */}
+          <div className="mt-10 flex flex-col items-center justify-center gap-2 text-center sm:flex-row sm:gap-4">
+            <p className="text-[0.86rem] font-light text-[#5E5750]">
+>>>>>>> origin/main
               Have a question about a specific saree, neckline, or fitting date?
             </p>
             <a
@@ -262,7 +416,11 @@ export function StudioFaq() {
               )}`}
               target="_blank"
               rel="noreferrer"
+<<<<<<< HEAD
               className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-full bg-[#722F43] px-5 text-[0.74rem] font-semibold tracking-[0.04em] !text-white transition-colors hover:bg-[#5A2235]"
+=======
+              className="inline-flex items-center gap-1.5 text-[0.78rem] font-semibold tracking-[0.06em] text-[#2F4838] underline decoration-[#2F4838]/40 underline-offset-4 transition-colors hover:text-[#1F1B18]"
+>>>>>>> origin/main
             >
               Ask Sudha on WhatsApp <ArrowUpRight aria-hidden="true" size={13} />
             </a>

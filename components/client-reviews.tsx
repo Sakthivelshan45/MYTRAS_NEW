@@ -337,9 +337,15 @@ export function ClientReviews() {
     >
       {/* Clean Editorial Header */}
       <div className="section-wrap">
+<<<<<<< HEAD
         <div className="flex flex-col items-center gap-6 border-b border-[#292522]/15 pb-7 text-center">
           <div>
             <div className="flex flex-wrap items-center justify-center gap-3 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-[#2F4838]">
+=======
+        <div className="flex flex-col justify-between gap-6 border-b border-[#292522]/15 pb-7 md:flex-row md:items-end">
+          <div>
+            <div className="flex flex-wrap items-center gap-3 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-[#2F4838]">
+>>>>>>> origin/main
               <span>Client diary</span>
               <span aria-hidden="true" className="text-[#B18A55]">·</span>
               <span className="inline-flex items-center gap-1.5 tabular-nums text-[#5E5750]">
@@ -355,7 +361,11 @@ export function ClientReviews() {
             </h2>
           </div>
 
+<<<<<<< HEAD
           <div className="flex flex-wrap items-center justify-center gap-5">
+=======
+          <div className="flex flex-wrap items-center gap-5">
+>>>>>>> origin/main
             <span className="text-[12px] font-medium tabular-nums text-[#5E5750]">
               {String(visibleIndex + 1).padStart(2, "0")} / {String(SAMPLE_REVIEWS.length).padStart(2, "0")}
             </span>

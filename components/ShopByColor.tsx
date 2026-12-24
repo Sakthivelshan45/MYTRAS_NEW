@@ -95,7 +95,11 @@ export function ShopByColor() {
       className="overflow-hidden border-y border-[#292522]/10 bg-[#F8F5EF] py-14 text-[#292522] sm:py-18 lg:py-24"
     >
       <div className="section-wrap grid gap-9 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:items-center lg:gap-12">
+<<<<<<< HEAD
         <header className="mx-auto max-w-3xl text-center lg:col-span-2">
+=======
+        <div className="min-w-0 text-center">
+>>>>>>> origin/main
           <p className="text-[0.62rem] font-semibold uppercase tracking-[0.2em] text-[#2F4838]">The cotton edit</p>
           <h2
             className="mt-2 text-[clamp(2.8rem,5.5vw,4.5rem)] font-bold leading-[0.9] tracking-[-0.065em] text-[#292522]"
@@ -104,9 +108,13 @@ export function ShopByColor() {
             Shop by
             <span className="block text-[#2F4838]">Color.</span>
           </h2>
+<<<<<<< HEAD
         </header>
         <div className="min-w-0 text-center">
           <p className="mx-auto max-w-xs text-sm leading-6 text-[#716A63]">
+=======
+          <p className="mx-auto mt-3 max-w-xs text-sm leading-6 text-[#716A63]">
+>>>>>>> origin/main
             Thoughtfully cut cotton pants with a soft feel and room to move. Choose a color to find your everyday fit.
           </p>
 
